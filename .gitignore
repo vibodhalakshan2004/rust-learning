@@ -1,0 +1,32 @@
+# Rust / Cargo build output (every lesson's project)
+**/target/
+**/*.rs.bk
+
+# Compiled binaries and debug files from `rustc` directly
+*.exe
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.dll
+*.so
+*.dylib
+*.o
+*.d
+
+# Installers
+rustup-init*
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment / secrets
+.env
